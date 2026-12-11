@@ -1,0 +1,4 @@
+slprj/
+*.slxc
+*.slx.autosave
+matlab/viterbi_frame_demo.slx
